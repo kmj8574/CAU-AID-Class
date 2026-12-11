@@ -21,7 +21,7 @@ Ensure you have the following installed:
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/CAU-AID-Class.git
+   git clone https://github.com/kmj8574/CAU-AID-Class.git
    ```
 2. Navigate to the project directory:
    ```bash
@@ -64,4 +64,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Developed by [김민준](https://github.com/yourusername)
+Developed by [김민준](https://github.com/kmj8574)
